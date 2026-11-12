@@ -12,6 +12,21 @@ namespace Nour11A
         private int x;
         private int y;
 
+        private static int c = 0;
+        
+        public const double PI=22/7;// = 100;
+
+        public const int G = 10;
+
+        public int GetC()
+        {
+            return c;
+        }
+
+        public static int GetC2()
+        {
+            return c;
+        }
         //constructors
         public Point(int x, int y)
         {

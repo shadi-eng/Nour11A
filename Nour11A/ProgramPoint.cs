@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Security.Cryptography;
 using System.Text;
 using System.Threading.Tasks;
 
@@ -8,7 +9,7 @@ namespace Nour11A
 {
     internal class ProgramPoint
     {
-        static void Main(string[] args)
+        static void MainPoint(string[] args)
         {
             //Point p1 = new Point(); //100,100
             //Point p2 = new Point(3, 2); //3,2
@@ -40,6 +41,19 @@ namespace Nour11A
             //Console.WriteLine(p5);
             Console.WriteLine(p6);
             Console.WriteLine(p6.ToString()); //RunTime Error
+            p4.GetC();
+            Point.GetC2(); //Static method can be called without creating an object
+            //الصفات الساكنة افضل اشي الها عمليات ساكنة تتعامل معها
+            //Point.PI = 22/7; //Error because PI is const
+            double m = Point.PI;
+            if(Point.PI==22/7)
+            {
+                Console.WriteLine("Equal");
+            }
+            else
+            {
+                Console.WriteLine("Not Equal");
+            }
         }
     }
 }
