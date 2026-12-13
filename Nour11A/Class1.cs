@@ -9,7 +9,7 @@ namespace Nour11A
 {
     internal class Class1
     {
-        static void Main(string[] args)
+        static void MainTest(string[] args)
         {
             //Node<int> n6=null;
 
